@@ -15,6 +15,22 @@
             "command": "bash .claude/hooks/block-db-reset.sh",
             "if": "Bash(*db:reset*)",
             "statusMessage": "Checking for destructive db reset..."
+          },
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/block-push-on-red.sh",
+            "statusMessage": "Checking tests before push..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/block-stop-on-red.sh",
+            "statusMessage": "Checking tests before finishing..."
           }
         ]
       }
