@@ -6,19 +6,19 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash .claude/hooks/block-db-reset.sh",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-db-reset.sh",
             "if": "Bash(*migrate reset*)",
             "statusMessage": "Checking for destructive db reset..."
           },
           {
             "type": "command",
-            "command": "bash .claude/hooks/block-db-reset.sh",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-db-reset.sh",
             "if": "Bash(*db:reset*)",
             "statusMessage": "Checking for destructive db reset..."
           },
           {
             "type": "command",
-            "command": "bash .claude/hooks/block-push-on-red.sh",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-push-on-red.sh",
             "statusMessage": "Checking tests before push..."
           }
         ]
@@ -29,7 +29,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "bash .claude/hooks/block-stop-on-red.sh",
+            "command": "bash \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/block-stop-on-red.sh",
             "statusMessage": "Checking tests before finishing..."
           }
         ]
